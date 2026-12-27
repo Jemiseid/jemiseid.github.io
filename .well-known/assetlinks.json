@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.jemiseid.makanzuhur",
+    "sha256_cert_fingerprints": ["7F:42:08:2A:F1:A2:AF:95:13:CB:B7:3B:6F:EA:EB:3D:07:07:00:DB:6F:F8:31:A3:F2:19:A8:87:6B:E9:D4:72"]
+  }
+}]
